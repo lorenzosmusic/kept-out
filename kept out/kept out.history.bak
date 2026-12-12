@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UndoHistory>
+  <UndoTransaction tv-sec="1756186155" tv-usec="516054" name="change velocities">
+    <NoteDiffCommand midi-source="818">
+      <ChangedNotes>
+        <Change property="Velocity" old="98" new="99" id="9311"/>
+        <Change property="Velocity" old="98" new="99" id="7340"/>
+        <Change property="Velocity" old="98" new="99" id="7103"/>
+        <Change property="Velocity" old="98" new="99" id="8576"/>
+        <Change property="Velocity" old="98" new="99" id="7595"/>
+        <Change property="Velocity" old="98" new="99" id="8819"/>
+        <Change property="Velocity" old="98" new="99" id="9064"/>
+        <Change property="Velocity" old="98" new="99" id="9560"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186155" tv-usec="539065" name="change velocities">
+    <NoteDiffCommand midi-source="818">
+      <ChangedNotes>
+        <Change property="Velocity" old="99" new="100" id="9311"/>
+        <Change property="Velocity" old="99" new="100" id="7340"/>
+        <Change property="Velocity" old="99" new="100" id="7103"/>
+        <Change property="Velocity" old="99" new="100" id="8576"/>
+        <Change property="Velocity" old="99" new="100" id="7595"/>
+        <Change property="Velocity" old="99" new="100" id="8819"/>
+        <Change property="Velocity" old="99" new="100" id="9064"/>
+        <Change property="Velocity" old="99" new="100" id="9560"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186187" tv-usec="60952" name="change velocities">
+    <NoteDiffCommand midi-source="818">
+      <ChangedNotes>
+        <Change property="Velocity" old="100" new="101" id="9311"/>
+        <Change property="Velocity" old="100" new="101" id="7340"/>
+        <Change property="Velocity" old="100" new="101" id="7103"/>
+        <Change property="Velocity" old="100" new="101" id="8576"/>
+        <Change property="Velocity" old="100" new="101" id="7595"/>
+        <Change property="Velocity" old="100" new="101" id="8819"/>
+        <Change property="Velocity" old="100" new="101" id="9064"/>
+        <Change property="Velocity" old="100" new="101" id="9560"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186187" tv-usec="251863" name="change velocities">
+    <NoteDiffCommand midi-source="818">
+      <ChangedNotes>
+        <Change property="Velocity" old="101" new="102" id="9311"/>
+        <Change property="Velocity" old="101" new="102" id="7340"/>
+        <Change property="Velocity" old="101" new="102" id="7103"/>
+        <Change property="Velocity" old="101" new="102" id="8576"/>
+        <Change property="Velocity" old="101" new="102" id="7595"/>
+        <Change property="Velocity" old="101" new="102" id="8819"/>
+        <Change property="Velocity" old="101" new="102" id="9064"/>
+        <Change property="Velocity" old="101" new="102" id="9560"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186187" tv-usec="330947" name="change velocities">
+    <NoteDiffCommand midi-source="818">
+      <ChangedNotes>
+        <Change property="Velocity" old="102" new="103" id="9311"/>
+        <Change property="Velocity" old="102" new="103" id="7340"/>
+        <Change property="Velocity" old="102" new="103" id="7103"/>
+        <Change property="Velocity" old="102" new="103" id="8576"/>
+        <Change property="Velocity" old="102" new="103" id="7595"/>
+        <Change property="Velocity" old="102" new="103" id="8819"/>
+        <Change property="Velocity" old="102" new="103" id="9064"/>
+        <Change property="Velocity" old="102" new="103" id="9560"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186200" tv-usec="829967" name="duplicate region">
+    <StatefulDiffCommand obj-id="362" type-name="ARDOUR::MidiPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="986"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186205" tv-usec="716843" name="split">
+    <StatefulDiffCommand obj-id="762" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="1003"/>
+          <Add id="994"/>
+          <Remove id="788"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186207" tv-usec="199465" name="delete objects">
+    <StatefulDiffCommand obj-id="762" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Remove id="1003"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186274" tv-usec="448224" name="capture">
+    <StatefulDiffCommand obj-id="762" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="1130"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186284" tv-usec="293278" name="Region start trim">
+    <StatefulDiffCommand obj-id="1130" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <start from="a0" to="a1587600000"/>
+        <length from="a4598886400@a7408800000" to="a3011286400@a8996400000"/>
+      </Changes>
+    </StatefulDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186313" tv-usec="744544" name="duplicate region">
+    <StatefulDiffCommand obj-id="362" type-name="ARDOUR::MidiPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="1182"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186535" tv-usec="507394" name="set loop range from selection">
+    <MementoCommand obj-id="57" type-name="ARDOUR::Locations">
+      <Locations>
+        <Location id="401" name="session" start="a0" end="a13200486400" flags="IsSessionRange" locked="0" timestamp="1756185359" cue="0"/>
+      </Locations>
+      <Locations>
+        <Location id="401" name="session" start="a0" end="a13200486400" flags="IsSessionRange" locked="0" timestamp="1756185359" cue="0"/>
+        <Location id="1263" name="Loop" start="a1058400000" end="a3175200000" flags="IsAutoLoop" locked="0" timestamp="1756186535" cue="0"/>
+      </Locations>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186928" tv-usec="881867" name="capture">
+    <StatefulDiffCommand obj-id="1252" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="1326"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186940" tv-usec="289262" name="Region start trim">
+    <StatefulDiffCommand obj-id="1326" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <start from="a0" to="a3175200000"/>
+        <length from="a7973990400@a0" to="a4798790400@a3175200000"/>
+      </Changes>
+    </StatefulDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186942" tv-usec="809311" name="region drag">
+    <StatefulDiffCommand obj-id="1326" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a4798790400@a3175200000" to="a4798790400@a1058400000"/>
+      </Changes>
+    </StatefulDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756186980" tv-usec="913441" name="Region end trim">
+    <StatefulDiffCommand obj-id="1326" type-name="ARDOUR::AudioRegion">
+      <Changes>
+        <length from="a4798790400@a1058400000" to="a4233600000@a1058400000"/>
+      </Changes>
+    </StatefulDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756187158" tv-usec="111544" name="capture">
+    <StatefulDiffCommand obj-id="1446" type-name="ARDOUR::AudioPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="1518"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756353579" tv-usec="773137" name="set loop range from selection">
+    <MementoCommand obj-id="1263" type-name="ARDOUR::Location">
+      <Location id="1263" name="Loop" start="a1058400000" end="a3175200000" flags="IsAutoLoop" locked="0" timestamp="1756186535" cue="0"/>
+      <Location id="1263" name="Loop" start="a1058400000" end="a5292000000" flags="IsAutoLoop" locked="0" timestamp="1756186535" cue="0"/>
+    </MementoCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseRange" zoom="1888" left-frame="0" y-origin="0">
+        <Selection>
+          <StripableView id="1190"/>
+          <TimelineRange start="a1058400000" end="a5292000000"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseRange" zoom="1888" left-frame="0" y-origin="0">
+        <Selection>
+          <StripableView id="1190"/>
+          <TimelineRange start="a1058400000" end="a5292000000"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756353659" tv-usec="340030" name="set loop range from selection">
+    <MementoCommand obj-id="1263" type-name="ARDOUR::Location">
+      <Location id="1263" name="Loop" start="a1058400000" end="a5292000000" flags="IsAutoLoop" locked="0" timestamp="1756186535" cue="0"/>
+      <Location id="1263" name="Loop" start="a1058400000" end="a3439795200" flags="IsAutoLoop" locked="0" timestamp="1756186535" cue="0"/>
+    </MementoCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseRange" zoom="1888" left-frame="0" y-origin="0">
+        <Selection>
+          <StripableView id="1190"/>
+          <TimelineRange start="a1058400000" end="a3439800000"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseRange" zoom="1888" left-frame="0" y-origin="0">
+        <Selection>
+          <StripableView id="1190"/>
+          <TimelineRange start="a1058400000" end="a3439800000"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction tv-sec="1756353681" tv-usec="15978" name="set loop range from selection">
+    <MementoCommand obj-id="1263" type-name="ARDOUR::Location">
+      <Location id="1263" name="Loop" start="a1058400000" end="a3439795200" flags="IsAutoLoop" locked="0" timestamp="1756186535" cue="0"/>
+      <Location id="1263" name="Loop" start="a1058400000" end="a3175200000" flags="IsAutoLoop" locked="0" timestamp="1756186535" cue="0"/>
+    </MementoCommand>
+    <MementoCommand obj-id="49" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseRange" zoom="944" left-frame="262432" y-origin="0">
+        <Selection>
+          <StripableView id="1190"/>
+          <TimelineRange start="a1058400000" end="a3175200000"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseRange" zoom="944" left-frame="262432" y-origin="0">
+        <Selection>
+          <StripableView id="1190"/>
+          <TimelineRange start="a1058400000" end="a3175200000"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+</UndoHistory>
